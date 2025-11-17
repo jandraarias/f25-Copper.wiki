@@ -1,6 +1,6 @@
 ## Table of Contents 
 #### Authors: Crystal Rivas
-
+---
 ### General
 - [Home](Home)
 
