@@ -1,0 +1,1 @@
+Users will be directed to this page upon first accessing the application.
