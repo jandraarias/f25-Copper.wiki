@@ -1,96 +1,96 @@
 **Author:** Balemual Ymamu
 
 
-Itinerary  
+**Itinerary**  
 A customized travel plan generated for travelers based on their preferences, interests, and budget.
 
-Personalized Profile  
+**Personalized Profile**  
 A user’s selected preferences including activities, cuisines, allergens, dislikes, and budget that shape itinerary results.
 
-AI-Driven Recommendations  
+**AI-Driven Recommendations**  
 Suggestions generated using user behavior patterns, similarity clustering, and learned tastes.
 
-Similarity Clustering  
+**Similarity Clustering**  
 Grouping users with similar interests to improve the accuracy of itinerary recommendations.
 
-Learned Tastes  
+**Learned Tastes**  
 The system’s improved ability to prioritize options based on previous user actions and submitted feedback.
 
-Hot Spot Recommendations  
-Suggestions for trending or newly popular locations rated highly by users with similar profiles.
+**Hot Spot Recommendations**  
+Recommendations for trending or newly popular locations rated highly by users with similar profiles.
 
-Dynamic Updates  
+**Dynamic Updates**  
 Real-time changes to itineraries triggered by factors such as weather, congestion, or new recommended activities.
 
-Weather Updates  
+**Weather Updates**  
 Notifications warning travelers of weather conditions that may disrupt their planned activities.
 
-Congestion Tracking  
-Tracking when areas or locations have high activity, helping users avoid overcrowded spaces.
+**Congestion Tracking**  
+Tracking crowds or high-traffic areas to help travelers avoid long wait times.
 
-Group Profile  
-A combined set of preferences from multiple travelers used to generate a shared group itinerary.
+**Group Profile**  
+A combined set of preferences from multiple travelers used to generate a shared itinerary.
 
-Joint Itinerary  
-A shared itinerary that incorporates all group members’ preferences and supports activity voting.
+**Joint Itinerary**  
+A shared itinerary that blends all group members’ preferences and supports activity voting.
 
-Choice Voting  
-A system allowing group members to vote on recommended activities during itinerary creation.
+**Choice Voting**  
+A voting system that allows group members to agree on selected activities.
 
-Local Expert  
-A verified resident who can upgrade itineraries, provide local advice, or lead personalized tours.
+**Local Expert**  
+A verified resident who provides itinerary upgrades, tailored advice, or personal tours.
 
-Expert Verification  
-The process used to confirm a local expert’s identity, specialty, and credibility.
+**Expert Verification**  
+A process to confirm a local expert’s identity, credibility, and specialties.
 
-Expert Review  
-Written explanations provided by experts detailing why they adjusted a traveler’s itinerary.
+**Expert Review**  
+Written explanations from experts about why they adjusted a traveler’s itinerary.
 
-Business Owner  
-A verified user who manages a business profile, advertises events, and provides promotions.
+**Business Owner**  
+A verified business user who manages their business listing, events, and promotions.
 
-Business Verification  
-A process used to confirm ownership of a business listed on the platform.
+**Business Verification**  
+A process businesses complete to confirm ownership before appearing on the platform.
 
-Review Interface  
-The interface where travelers read and submit reviews, photos, and star ratings.
+**Review Interface**  
+The part of the app where travelers read and submit reviews, photos, and star ratings.
 
-Traveler Review  
-Written feedback and ratings submitted by travelers about visited locations.
+**Traveler Review**  
+User-submitted ratings and feedback about visited locations.
 
-Explorer Rewards  
-A point-based system where users earn rewards for contributing reviews and engaging with the app.
+**Explorer Rewards**  
+A point-based program that rewards users for reviews and engagement.
 
-Reward Redemption  
-The ability to use collected points to receive discounts or premium services.
+**Reward Redemption**  
+Using collected points for discounts or local expert services.
 
-Itinerary Builder Interface  
-The interface where users can add, remove, or reorganize activities in their itinerary.
+**Itinerary Builder Interface**  
+The interface where users can view, add, remove, or reorganize travel activities.
 
-Preference Input  
-The process where users record their interests, budget, allergens, or trip-specific needs.
+**Preference Input**  
+The process where travelers enter interests, foods, budget, or trip preferences.
 
-Guest Itinerary Mode  
-A temporary itinerary system that allows users without an account to generate travel plans.
+**Guest Itinerary Mode**  
+Allows itinerary creation without requiring an account, using temporary session data.
 
-Account Management  
-Tools for users to update personal details, preferences, or delete their account.
+**Account Management**  
+Tools for updating user details, preferences, or deleting accounts.
 
-Authentication  
-The login system that prevents unauthorized access for travelers, experts, and businesses.
+**Authentication**  
+Login features preventing unauthorized access to traveler, expert, or business accounts.
 
-Notification System  
-Automatic alerts sent for itinerary changes, expert messages, weather disruptions, and more.
+**Notification System**  
+Automated alerts about itinerary changes, weather issues, expert messages, or schedule updates.
 
-Admin Dashboard  
-A backend panel used to manage data, review entries, verify experts, and oversee system activity.
+**Admin Dashboard**  
+A panel used to manage data, verify accounts, and oversee system operations.
 
-Database Schema  
-A structured representation of how users, itineraries, businesses, reviews, and preferences are stored.
+**Database Schema**  
+A structured model showing how users, itineraries, preferences, and businesses are stored.
 
-API (Application Programming Interface)  
-Tools that enable communication between system components and external services such as maps or rewards.
+**API (Application Programming Interface)**  
+Connections allowing the app to use external services like maps, reviews, or data integrations.
 
-Local Discovery  
-A feature helping travelers find hidden local attractions through AI-enhanced suggestions.
+**Local Discovery**  
+A feature that helps travelers find unique or hidden local attractions using AI and expert insights.
 
