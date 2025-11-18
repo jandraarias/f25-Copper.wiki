@@ -12,6 +12,7 @@
 - [Business Workflows](Business-Workflows)
 - [Explorer Rewards Workflows](Explorer-Rewards-Workflows)
 - [Account Management Workflows](Account-Management-Workflows)
+- [Algorithmic / Backend Processes](Algorithmic-/-Backend-Processes)
 
 ### Interfaces
 - [Login](Login-Interface)
