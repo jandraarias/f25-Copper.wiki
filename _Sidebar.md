@@ -8,6 +8,7 @@
 ### Processes
 - [User Authentication](User-Authentication)
 - [Traveler Workflows](Traveler-Workflows)
+- [Local Expert Workflows](Local-Expert-Workflows)
 
 ### Interfaces
 - [Login](Login-Interface)
