@@ -6,7 +6,7 @@
 - [Glossary & Definitions](Glossary-&-Definitions)
 
 ### Processes
-- [Processes] (Processes)
+- [Processes](Processes)
 
 ### Interfaces
 - [Login](Login-Interface)
