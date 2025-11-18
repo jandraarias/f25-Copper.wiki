@@ -1,9 +1,9 @@
 ## Table of Contents 
-#### Authors: Crystal Rivas
+#### Authors: Crystal Rivas, Balemual Ymamu
 ---
 ### General
 - [Home](Home)
--[Glossary & Definitions] (Glossary-&-Definitions)
+-[Glossary & Definitions](Glossary-&-Definitions)
 ### Processes
 -
 
