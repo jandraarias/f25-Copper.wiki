@@ -9,6 +9,7 @@
 - [User Authentication](User-Authentication)
 - [Traveler Workflows](Traveler-Workflows)
 - [Local Expert Workflows](Local-Expert-Workflows)
+- [Business Workflows](Business-Workflows)
 
 ### Interfaces
 - [Login](Login-Interface)
