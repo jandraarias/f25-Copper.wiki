@@ -10,6 +10,7 @@
 - [Traveler Workflows](Traveler-Workflows)
 - [Local Expert Workflows](Local-Expert-Workflows)
 - [Business Workflows](Business-Workflows)
+- [Explorer Rewards Workflows](Explorer-Rewards-Workflows)
 - [Account Management Workflows](Account-Management-Workflows)
 
 ### Interfaces
