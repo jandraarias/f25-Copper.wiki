@@ -13,6 +13,7 @@
 - [Account Creation](Account-Creation-Interface)
 - [Traveler Dashboard](Traveler-Dashboard-Interface)
 - [Itinerary](Itinerary-Interface)
+- [Preference Profile](Preference-Profile-Interface)
 
 ### Tasks – How To
 -
