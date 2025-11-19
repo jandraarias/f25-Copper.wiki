@@ -1,5 +1,6 @@
 **References**
-Author: Jandra D. Arias Tavarez
+
+**Author:**  Jandra D. Arias Tavarez
 
 - [1] UNWTO, “International Tourism Recovers Pre-Pandemic Levels in 2024,” Unwto.org,
 Jan. 25, 2025. https://www.unwto.org/news/international-tourism-recovers-pre-pandemic-
