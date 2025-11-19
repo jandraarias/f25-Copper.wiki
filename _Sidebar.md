@@ -28,6 +28,7 @@
 - [Register](Register)
 - [Sign In](Sign-In)
 - [Profile](Profile)
+- [Dashboard](Dashboard)
 - [Preference Profiles](Preference-Profile-Creation)
 - [Itineraries](Itinerary-Creation)
 - [Local Experts](Local-Experts)
