@@ -26,6 +26,7 @@
 
 ### Tasks – How To
 - [Register](Register)
+- [Sign In](Sign-In)
 - [Preference Profiles](Preference-Profile-Creation)
 - [Itineraries](Itinerary-Creation)
 - [Local Experts](Local-Experts)
