@@ -29,3 +29,4 @@
 - [Preference Profiles](Preference-Profile-Creation)
 - [Itineraries](Itinerary-Creation)
 - [Local Experts](Local-Experts)
+- [Rewards](Rewards)
