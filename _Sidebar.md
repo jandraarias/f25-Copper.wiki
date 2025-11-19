@@ -25,4 +25,4 @@
 - [Rewards](Rewards-Interface)
 
 ### Tasks – How To
-- [How to Register](How-to-Register)
+- [Register](Register)
