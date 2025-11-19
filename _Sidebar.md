@@ -1,8 +1,9 @@
 ## Table of Contents
-### Authors: Crystal Rivas, Balemual Ymamu
+### Authors: Crystal Rivas, Balemual Ymamu, Jandra D. Arias Tavarez
 
 ### General
 - [Home](Home)
+- [References] (References)
 - [Glossary & Definitions](Glossary-&-Definitions)
 
 ### Processes
