@@ -26,4 +26,5 @@
 
 ### Tasks – How To
 - [Register](Register)
-- [Preference Profile](Preference-Profile-Creation)
+- [Preference Profiles](Preference-Profile-Creation)
+- [Itineraries](Itinerary-Creation)
