@@ -26,3 +26,4 @@
 
 ### Tasks – How To
 - [Register](Register)
+- [Preference Profile](Preference-Profile-Creation)
