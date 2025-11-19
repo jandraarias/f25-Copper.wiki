@@ -1,9 +1,8 @@
 ## Table of Contents
-### Authors: Crystal Rivas, Balemual Ymamu, Jandra D. Arias Tavarez
+### Authors: Crystal Rivas, Balemual Ymamu
 
 ### General
 - [Home](Home)
-- [References] (References)
 - [Glossary & Definitions](Glossary-&-Definitions)
 
 ### Processes
@@ -28,6 +27,7 @@
 ### Tasks – How To
 - [Register](Register)
 - [Sign In](Sign-In)
+- [Profile](Profile)
 - [Preference Profiles](Preference-Profile-Creation)
 - [Itineraries](Itinerary-Creation)
 - [Local Experts](Local-Experts)
