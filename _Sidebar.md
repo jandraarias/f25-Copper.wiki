@@ -18,6 +18,7 @@
 ### Interfaces
 - [Login](Login-Interface)
 - [Account Creation](Account-Creation-Interface)
+- [Forgot Password](Forgot-Password-Interface)
 - [Account Profile](Account-Profile-Interface)
 - [Traveler Dashboard](Traveler-Dashboard-Interface)
 - [Itinerary](Itinerary-Interface)
