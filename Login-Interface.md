@@ -9,9 +9,9 @@ The Login Interface serves as a way for users with existing accounts to login. H
 * **Itiner-Ease Logo**: The Itiner-Ease Logo and name is featured at the top of the page.
 * **Welcome Message**: A brief message welcoming returning users to the web application.
 * **Login Form**: The form by which users may login to the application.
-** Email Field: The field where users enter the email they used to signup.
-** Password Field: The field where users enter the password they used to signup.
-** Log in Button: A button to confirm your form submission.
+  * Email Field: The field where users enter the email they used to signup.
+  * Password Field: The field where users enter the password they used to signup.
+  * Log in Button: A button to confirm your form submission.
 * **Remember Me Checkbox**: A checkbox that will autofill the Login form with future visits
 * **Forgot Password? Link**: A link to allow the user to reset their password.
 * **Need an Account? Link**: A link to begin the account creation process.
