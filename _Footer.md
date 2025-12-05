@@ -1,4 +1,4 @@
-<!-- footer.html -->
+<!-- copy and paste from footer.html in the team website-->
 
 <footer>
   <p>&copy; 2025 ItinerEase. All Rights Reserved.</p>
