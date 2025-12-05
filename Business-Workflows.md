@@ -1,1 +1,138 @@
-Authors: William Mbandi
+**Authors: William Mbandi**, **Balemual Ymamu**
+# Business Workflows
+
+
+## Overview
+The Business Workflow describes how local businesses interact with the Itiner-Ease platform.  
+This includes account creation, verification, reward program setup, location management, and engagement with travelers.
+
+These workflows support the system features described in our prototype: business profiles, rewards programs, promotions, congestion tracking, and review management.
+
+## 1. Business Account Registration
+
+### Goal
+Allow a business owner to create an account and claim or register their business.
+
+### Workflow Steps
+1. Business owner selects “Create Business Account.”
+2. System displays registration form:
+   - Business name  
+   - Owner name  
+   - Email  
+   - Phone number  
+   - Proof of ownership (upload required)
+3. User submits the form.
+4. System validates inputs.
+5. System creates a Pending Verification business profile.
+6. Admin receives a notification to review documentation.
+7. Once approved:
+   - Business account becomes Active  
+   - Owner can now access dashboard features
+
+## 2. Business Verification Process
+
+### Goal
+Verify business ownership to prevent false claims.
+
+### Workflow Steps
+1. Admin opens the Verification Queue.
+2. Admin reviews uploaded documentation:
+   - Business license  
+   - Utility bill  
+   - Website link  
+   - Storefront image  
+3. Admin accepts or rejects the claim.
+4. System sends automated email:
+   - Approved → Access granted  
+   - Rejected → Additional documents required  
+
+## 3. Business Profile Management
+
+### Goal
+Allow businesses to manage their public information.
+
+### Business Can Update
+- Name & description  
+- Operating hours  
+- Location (map pin)  
+- Categories  
+- Photos  
+- Rewards participation level  
+- Events or seasonal offers  
+
+### Workflow Steps
+1. Business owner opens Dashboard → Profile.
+2. Edits fields as needed.
+3. System validates changes.
+4. Updated data syncs to:
+   - Traveler search results  
+   - Itinerary builder recommendations  
+   - Local expert interface  
+
+## 4. Rewards Program Setup
+
+### Goal
+Enable businesses to offer incentives to travelers.
+
+### Reward Types
+- Discounts  
+- Bonus reward points  
+- Group promotions  
+- Limited-time offers  
+
+### Workflow Steps
+1. Business opens the Rewards Panel.
+2. Selects a reward type.
+3. Sets rules (dates, limits, eligibility).
+4. System saves and displays the reward.
+5. Travelers see the reward in:
+   - Search  
+   - Itineraries  
+   - Business profile  
+
+## 5. Business Analytics Workflow
+
+### Goal
+Provide businesses with insights into traveler engagement.
+
+### Includes Metrics On
+- Profile views  
+- Clicks and favorites  
+- Reward usage  
+- Review sentiment  
+- Peak visiting times  
+
+### Workflow Steps
+1. Business opens the Analytics Dashboard.
+2. System loads:
+   - Review data  
+   - Reward logs  
+   - Traveler interactions  
+3. Dashboard displays metrics and graphs.
+4. Business adjusts offerings based on insights.
+
+## 6. Review Interaction Workflow
+
+### Goal
+Allow businesses to manage traveler reviews.
+
+### Workflow Steps
+1. Traveler submits a review.
+2. Review appears on the business profile.
+3. Business receives a notification.
+4. Business can:
+   - Respond publicly  
+   - Flag inappropriate content  
+5. Admin reviews flagged posts.
+
+## 7. Business–Traveler Engagement Workflow
+
+### Goal
+Track interactions between travelers and businesses.
+
+### Workflow Steps
+1. Traveler adds a business to their itinerary.
+2. Reward indicators appear if applicable.
+3. Traveler checks in.
+4. System awards points and logs visit.
+5. Data updates in analytics.
