@@ -1,7 +1,11 @@
 #### Authors: Crystal Rivas
 # How to view your profile.
-*You can access your profile after creating account and have signed in. 
-## Step 1 - Your preference profile may be accessed at any time by clicking on "+ Preferences" at the top of the page. 
-<img width="1364" height="709" alt="step1Profile" src="https://github.com/user-attachments/assets/b3b4ffb2-3fad-461f-81d4-ad096314ab20" />
+## Step 1 - You can access your profile after creating account and have signed in. 
+### You then will have access to:
+- Create Itineraries
+- Add Preferences
+- View Experts
+- View Messages
+- View Rewards
 
-## Step 2 - 
+<img width="1364" height="707" alt="step1Profile" src="https://github.com/user-attachments/assets/cb58353c-6ddf-4cb5-b4fc-9f8f850481d1" />
