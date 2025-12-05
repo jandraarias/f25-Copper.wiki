@@ -1,8 +1,8 @@
-# **Business Workflows** 
+# Business Workflows
 
  
 
-**Authors:** **Crystal Rivas**, **Balemual Ymamu**, **Jandra D. Arias Tavarez** 
+**Authors:** **Balemual Ymamu**
 
  
 
