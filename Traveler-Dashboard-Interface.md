@@ -16,6 +16,7 @@ The Traveler Dashboard Interface serves as a landing page where the user can vie
   * Username Dropdown Menu: A button that creates a dropdown menu.
     * Profile Dropdown Selection: A link to take the user to their profile settings page.
     * Log Out Dropdown Selection: A link that logs out the current user and returns them to the welcome page.
+
 <img width="1235" height="65" alt="navbar" src="https://github.com/user-attachments/assets/7a1be537-4fa0-4845-b1f3-98952c662718" />
 
 # 
@@ -23,6 +24,7 @@ The Traveler Dashboard Interface serves as a landing page where the user can vie
 * **Page Title**: The title of the current Page
 * **New Itinerary Button**: A button that takes the user to the itinerary creation process.
 * **Welcome Card**: A card that explains the purpose of the current page.
+
 <img width="1250" height="290" alt="1" src="https://github.com/user-attachments/assets/3a949c47-4b02-4ed0-8a58-06d70067779e" />
 
 # 
@@ -42,6 +44,7 @@ The Traveler Dashboard Interface serves as a landing page where the user can vie
     * Preference Profile Name: The name of the given preference profile.
     * Preference Quantity: The amount of preferences in the given preference profile.
     * Preference Profile View Button: A button to take the user to the given preference profile's page.
+
 <img width="1250" height="292" alt="3" src="https://github.com/user-attachments/assets/189c141f-74b4-41f4-acb6-80d7b4f9498c" />
 
 # 
@@ -55,8 +58,8 @@ The Traveler Dashboard Interface serves as a landing page where the user can vie
 * Rewards Link: The Rewards Link will take the user to the Explorer Rewards Interface.
 * Profile Dropdown Selection: The Profile Dropdown Selection in the Username Dropdown Menu will take the user to the Account Profile Interface.
 * Log Out Dropdown Selection: The Log Out Dropdown Selection in the Username Dropdown Menu will log out the user and return them to the Welcome Page Interface
-* Itinerary View Button: The Itinerary View Button in each entry in the Upcoming Itineraries Card will take the user to the corresponding Itinerary Interface.
-* Preference Profile View Button: The Preference Profile View Button in each entry in the Preference Profile Card will take the user to the corresponding Preference Profile Interface.
+* Itinerary View Button: The Itinerary View Button in each entry in the Upcoming Itineraries Card will take the user to the corresponding Specific Itinerary Interface.
+* Preference Profile View Button: The Preference Profile View Button in each entry in the Preference Profile Card will take the user to the corresponding Specific Preference Profile Interface.
 
 # Related Tasks
 
