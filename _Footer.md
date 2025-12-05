@@ -10,8 +10,6 @@
 
 ### These workflows support the system features described in our prototype: business profiles, rewards programs, promotions, congestion tracking, and review management.
 
-### ---
-
 ### ## **1. Business Account Registration**
 
 ### ### **Goal**
@@ -33,8 +31,6 @@
 ###    - Business account becomes **Active**
 ###    - Owner can now access dashboard features
 
-### ---
-
 ### ## **2. Business Verification Process**
 
 ### ### **Goal**
@@ -51,8 +47,6 @@
 ### 4. System sends automated email:
 ###    - **Approved** → access granted  
 ###    - **Rejected** → additional documents required  
-
-### ---
 
 ### ## **3. Business Profile Management**
 
@@ -77,8 +71,6 @@
 ###    - Itinerary builder recommendations  
 ###    - Local expert interface  
 
-### ---
-
 ### ## **4. Rewards Program Setup**
 
 ### ### **Goal**
@@ -99,8 +91,6 @@
 ###    - Search results  
 ###    - Itinerary customization  
 ###    - Business profile  
-
-### ---
 
 ### ## **5. Business Analytics Workflow**
 
@@ -124,8 +114,6 @@
 ### 3. Dashboard displays charts and metrics.
 ### 4. Business adjusts strategies based on insights.
 
-### ---
-
 ### ## **6. Review Interaction Workflow**
 
 ### ### **Goal**
@@ -140,8 +128,6 @@
 ###    - **Flag inappropriate content**
 ### 5. Admin reviews flagged content when necessary.
 
-### ---
-
 ### ## **7. Business–Traveler Engagement Workflow**
 
 ### ### **Goal**
@@ -154,7 +140,6 @@
 ### 4. System awards reward points and logs visit details.
 ### 5. Data updates in the business analytics dashboard.
 
-### ---
 ### ***
 
 ### ***
