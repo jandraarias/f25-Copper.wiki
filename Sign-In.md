@@ -1,5 +1,5 @@
 #### Authors: Crystal Rivas
-# How to Log In
+# How to Sign In
 
 ## Step 1 - Fill out your email address and password.
 ## Step 2 - Click on "Log In".
