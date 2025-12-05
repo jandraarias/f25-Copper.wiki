@@ -28,7 +28,7 @@
 
 ### Tasks – How To
 - [Register](Register)
-- [Log In](Log In)
+- [Sign In](Sign In)
 - [Profile](Profile)
 - [Dashboard](Dashboard)
 - [Preference Profiles](Preference-Profile-Creation)
