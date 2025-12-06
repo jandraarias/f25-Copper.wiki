@@ -45,6 +45,7 @@ The Itinerary Interface serves as a location through which a user can view, modi
 * Itiner-Ease Logo: The Itiner-Ease Logo Link in the navigation bar will take the user to the current Traveler Dashboard Interface.
 * Dashboard Link: The Dashboard Link in the navigation bar will take the user to the current Traveler Dashboard Interface.
 * Itineraries Link: The Itineraries Link in the navigation bar will take the user to the Itinerary Interface.
+* Preferences Link: The Itineraries Link in the navigation bar will take the user to the Preferences Interface.
 * Experts Link: The Experts Link in the navigation bar will take the user to the Local Experts Interface.
 * Rewards Link: The Rewards Link will take the user to the Explorer Rewards Interface.
 * Profile Dropdown Selection: The Profile Dropdown Selection in the Username Dropdown Menu will take the user to the Account Profile Interface.
