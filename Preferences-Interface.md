@@ -2,7 +2,7 @@
 
 # **Purpose**
 
-The Traveler Dashboard Interface serves as a landing page where the user can view their upcoming itineraries, created Preference Profiles, and navigate to the other pages of the Itiner-Ease web application.
+The Preferences Interface serves as a landing page where the user can view, modify and delete their created Preference Profiles, and navigate to the other pages of the Itiner-Ease web application.
 
 # **Layout**
 
