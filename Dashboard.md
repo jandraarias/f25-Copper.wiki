@@ -1,5 +1,5 @@
 #### Authors: William Poston
-# How to view your dashboard.
+# Viewing Your Dashboard
 ## Step 1 - You can access your dashboard after creating account and have signed in. You are automatically brought to the dashboard.
 ### You then will have access to:
 - View and Accept/Decline itinerary invitations
