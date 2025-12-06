@@ -23,7 +23,7 @@ The Preferences Interface serves as a landing page where the user can view, modi
 # 
 
 * **Page Title**: The title of the current Page
-* **New Itinerary Button**: A button that takes the user to the itinerary creation process.
+* **New Preference Profile Button**: A button that takes the user to the preference profile creation process.
 * **Welcome Card**: A card that explains the purpose of the current page.
 
 <img width="1250" height="330" alt="2" src="https://github.com/user-attachments/assets/66b7f862-4f19-45c1-bfbc-cdd9ae63ce7c" />
