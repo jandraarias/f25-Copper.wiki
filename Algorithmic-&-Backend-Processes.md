@@ -2,7 +2,7 @@ Authors: William Mbandi
 
 # Overview
 
-On the backend, Itiner-Ease is organized around an application layer + data layer with dedicated APIs for personalized itineraries, explorer rewards, and dynamic updates, backed by a database that stores profiles, preferences, and reviews.  ￼ The core “AI” behavior combines a location scoring algorithm (based on preference profile) with an OpenAI GPT-model to generate an itinerary.  ￼
+On the backend, Itiner-Ease is organized around an application layer + data layer with dedicated APIs for personalized itineraries, explorer rewards, and dynamic updates, backed by a database that stores profiles, preferences, and reviews. The core “AI” behavior combines a location scoring algorithm (based on preference profile) with an OpenAI to generate an itinerary.  ￼
 
 ## 1. Account Creation & Authentication (Backend)
 
