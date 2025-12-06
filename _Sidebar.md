@@ -22,7 +22,7 @@
 - [Account Profile](Account-Profile-Interface)
 - [Traveler Dashboard](Traveler-Dashboard-Interface)
 - [Itinerary](Itinerary-Interface)
-- [Preference Profile](Preference-Profile-Interface)
+- [Preferences](Preferences-Interface)
 - [Local Expert](Local-Expert-Interface)
 - [Rewards](Rewards-Interface)
 
