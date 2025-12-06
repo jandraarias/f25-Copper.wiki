@@ -12,8 +12,8 @@
 <img width="1186" height="858" alt="Screenshot 2025-12-06 011238" src="https://github.com/user-attachments/assets/4555d838-4f53-44b7-a556-9edcf7a241c6" />
 
 ## Step 4 - Select Optional Features (Not Required)
-Collaboration: Allows other users to co-edit your itinerary using email invitations
-Add Local Expert: Enables adding a verified expert for guidance, suggestions, or trip planning support
+* Collaboration: Allows other users to co-edit your itinerary using email invitations
+* Add Local Expert: Enables adding a verified expert for guidance, suggestions, or trip planning support
 
 <img width="753" height="140" alt="Screenshot 2025-12-06 011933" src="https://github.com/user-attachments/assets/28dfc7c5-77d3-43fe-b526-e483dc8579cf" />
 
