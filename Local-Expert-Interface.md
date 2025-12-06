@@ -17,11 +17,13 @@ The Local Experts interface allows travelers to:
 * Preview expert details (bio, reviews, location)
 * Open full expert profile pages
 * Message experts directly for guidance or personalized trip support
-<img width="135" height="82" alt="Screenshot 2025-12-06 003516" src="https://github.com/user-attachments/assets/5177fa59-a6b7-4f04-8641-df5cc5e920c6" />
+
+<img width="357" height="403" alt="Screenshot 2025-12-06 003535" src="https://github.com/user-attachments/assets/25306b37-cd81-4c54-8f4c-3c8df80cd565" />
 
 
 * Quick access to users personal inbox
-<img width="357" height="403" alt="Screenshot 2025-12-06 003535" src="https://github.com/user-attachments/assets/b6b6ad84-5e29-46a2-a0b4-e80e83f9d09e" />
+<img width="135" height="82" alt="Screenshot 2025-12-06 003516" src="https://github.com/user-attachments/assets/7bfd6e7b-3b82-42be-bdb4-99418aa97e0b" />
+
 
 # **Navigation**
 
