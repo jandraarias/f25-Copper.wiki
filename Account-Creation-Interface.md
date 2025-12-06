@@ -30,3 +30,5 @@ The Account Creation Interface serves as a way for users to create an account th
 * The Already Registered? Link will redirect users to the Login Interface.
 
 # **Related Tasks**
+
+* [Profile](Profile)
