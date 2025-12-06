@@ -11,6 +11,8 @@ The Local Experts interface allows travelers to:
 
 * View a list of experts available in the selected destination
 
+<img width="1126" height="550" alt="Screenshot 2025-12-06 004821" src="https://github.com/user-attachments/assets/7fed89e5-1264-43a4-a0b3-7abe10b0d617" />
+
 * Sort experts by relevance, popularity, or other ranking criteria
 <img width="313" height="168" alt="Screenshot 2025-12-06 003506" src="https://github.com/user-attachments/assets/bc5c579a-3378-4cc0-91df-1aa36d0e1769" />
 
