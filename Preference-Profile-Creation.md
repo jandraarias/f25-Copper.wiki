@@ -1,5 +1,5 @@
 #### Authors: William Poston
-# How to create preference profiles.
+# How to create preference profiles
 ## Step 1 - Click on "Preferences" in the navigation bar at the top of your screen.
 
 <img width="1252" height="339" alt="image" src="https://github.com/user-attachments/assets/6e33c76b-d45a-4523-aab0-86c84deef218" />
